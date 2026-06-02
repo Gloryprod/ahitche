@@ -5,7 +5,7 @@
 // ============================================================
 
 /* ---- CONFIG ---- */
-const WA_NUMBER = "22994293428"; // Carlos : remplacer par numéro officiel
+const WA_NUMBER = "22998136635"; // Carlos : remplacer par numéro officiel
 
 /* ---- DOM READY — tout est initialisé ici ---- */
 document.addEventListener('DOMContentLoaded', () => {
