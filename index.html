@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ahitché — Service de ravitaillement alimentaire intelligent. Formules alimentaires livrées à domicile à Cotonou et Abomey-Calavi." />
+  <meta property="og:title" content="Ahitché — Le marché, organisé pour vous" />
+  <meta property="og:description" content="Formules alimentaires complètes livrées à domicile. Commande en 3 minutes sur WhatsApp." />
+  <meta property="og:type" content="website" />
+  <title>Ahitché — Le marché, organisé pour vous</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BARRE DE PROGRESSION SCROLL -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#accueil" class="nav-logo" aria-label="Ahitché — Accueil">
+        <span class="logo-mark">Ahi</span><span class="logo-accent">tché</span>
+      </a>
+
+      <!-- Nav links desktop -->
+      <div class="nav-links" id="navLinks">
+        <a href="#probleme">Pourquoi Ahitché ?</a>
+        <a href="#formules">Formules</a>
+        <a href="#comment">Comment ça marche</a>
+        <a href="#variables">Cette semaine</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="https://wa.me/22994293428?text=Bonjour%20Ahitch%C3%A9%20!%20Je%20souhaite%20d%C3%A9couvrir%20vos%20formules." class="nav-cta" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.971 0C5.362 0 0 5.373 0 11.994c0 2.117.554 4.103 1.523 5.828L.057 23.882l6.218-1.632A11.946 11.946 0 0011.97 24c6.61 0 11.972-5.373 11.972-11.994C23.942 5.372 18.58 0 11.97 0zm.001 21.818a9.917 9.917 0 01-5.062-1.384l-.363-.216-3.761.987 1.004-3.665-.237-.376a9.918 9.918 0 01-1.523-5.295c0-5.475 4.453-9.934 9.942-9.934 5.488 0 9.941 4.46 9.941 9.934 0 5.476-4.453 9.935-9.941 9.935z" fill-rule="evenodd" clip-rule="evenodd"/></svg>
+          <span>Commander</span>
+        </a>
+
+        <!-- Hamburger mobile -->
+        <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-grain"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Livraisons actives à Calavi Kpota
+      </div>
+
+      <h1 class="hero-title">
+        Votre alimentation<br />
+        <em>organisée sans stress.</em>
+      </h1>
+
+      <p class="hero-sub">
+        Formules alimentaires complètes livrées à domicile chaque semaine.<br />
+        Cotonou &amp; Abomey-Calavi — Commande en moins de 3 minutes.
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/22994293428?text=Bonjour%20Ahitch%C3%A9%20!%20Je%20souhaite%20d%C3%A9couvrir%20vos%20formules." class="btn-primary" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.971 0C5.362 0 0 5.373 0 11.994c0 2.117.554 4.103 1.523 5.828L.057 23.882l6.218-1.632A11.946 11.946 0 0011.97 24c6.61 0 11.972-5.373 11.972-11.994C23.942 5.372 18.58 0 11.97 0zm.001 21.818a9.917 9.917 0 01-5.062-1.384l-.363-.216-3.761.987 1.004-3.665-.237-.376a9.918 9.918 0 01-1.523-5.295c0-5.475 4.453-9.934 9.942-9.934 5.488 0 9.941 4.46 9.941 9.934 0 5.476-4.453 9.935-9.941 9.935z" fill-rule="evenodd" clip-rule="evenodd"/></svg>
+          Commander sur WhatsApp
+        </a>
+        <a href="#formules" class="btn-secondary">Voir les formules</a>
+      </div>
+
+      <div class="hero-trust">
+        <div class="trust-item">
+          <span class="trust-icon">🚀</span>
+          <span>Livraison 72h</span>
+        </div>
+        <div class="trust-sep" aria-hidden="true"></div>
+        <div class="trust-item">
+          <span class="trust-icon">📦</span>
+          <span>16 produits garantis</span>
+        </div>
+        <div class="trust-sep" aria-hidden="true"></div>
+        <div class="trust-item">
+          <span class="trust-icon">🛡️</span>
+          <span>Satisfait ou compensé</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== PROBLÈME ========== -->
+  <section class="probleme" id="probleme">
+    <div class="container">
+      <div class="section-label">Pourquoi Ahitché ?</div>
+
+      <div class="probleme-grid">
+        <div class="probleme-card" data-reveal>
+          <div class="prob-icon" aria-hidden="true">⏰</div>
+          <h3>Pas le temps</h3>
+          <p>Les marchés sont loin, encombrés, exigeants. Faire les courses prend 2 à 4 heures que vous n'avez plus.</p>
+        </div>
+        <div class="probleme-card" data-reveal>
+          <div class="prob-icon" aria-hidden="true">💸</div>
+          <h3>Budget imprévisible</h3>
+          <p>Les prix fluctuent, les achats s'accumulent. Chaque semaine, difficile de savoir ce qu'on a vraiment dépensé pour manger.</p>
+        </div>
+        <div class="probleme-card" data-reveal>
+          <div class="prob-icon" aria-hidden="true">🥗</div>
+          <h3>Alimentation désorganisée</h3>
+          <p>Manger équilibré demande de la planification. Sans organisation, on improvise, on gaspille, on se stresse.</p>
+        </div>
+      </div>
+
+      <div class="probleme-solution" data-reveal>
+        <div class="solution-line" aria-hidden="true"></div>
+        <p class="solution-text">Ahitché s'occupe de tout.</p>
+        <div class="solution-line" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FORMULES ========== -->
+  <section class="formules" id="formules">
+    <div class="container">
+      <div class="section-label">Nos formules</div>
+      <h2 class="section-title">Choisissez votre niveau<br /><em>de confort</em></h2>
+
+      <div class="formules-grid">
+
+        <!-- ESSENTIEL -->
+        <div class="formule-card formule-essentiel" data-reveal>
+          <div class="formule-header">
+            <span class="formule-emoji" aria-hidden="true">🌿</span>
+            <div>
+              <div class="formule-name">AHI ESSENTIEL</div>
+              <div class="formule-cible">1 personne · par semaine</div>
+            </div>
+          </div>
+          <p class="formule-slogan">« Les bases de votre semaine déjà organisées. »</p>
+          <div class="formule-stats">
+            <div class="stat"><span class="stat-val">20–30</span><span class="stat-label">repas possibles</span></div>
+            <div class="stat"><span class="stat-val">2–4h</span><span class="stat-label">économisées</span></div>
+          </div>
+          <div class="formule-prix-bloc">
+            <span class="prix-barre">24 000 FCFA</span>
+            <span class="prix-reel">10 800 <small>FCFA</small></span>
+          </div>
+          <a href="https://wa.me/22994293428?text=Bonjour%20Ahitch%C3%A9%20!%20Je%20souhaite%20commander%20la%20formule%20AHI%20ESSENTIEL%20(10%20800%20FCFA).%20Pouvez-vous%20me%20confirmer%20les%20d%C3%A9tails%20%3F" class="formule-btn" target="_blank" rel="noopener">
+            Commander — WhatsApp
+          </a>
+        </div>
+
+        <!-- ÉQUILIBRÉ (mis en avant) -->
+        <div class="formule-card formule-equilibre featured" data-reveal>
+          <div class="featured-badge">⭐ Le plus choisi</div>
+          <div class="formule-header">
+            <span class="formule-emoji" aria-hidden="true">🌾</span>
+            <div>
+              <div class="formule-name">AHI ÉQUILIBRÉ</div>
+              <div class="formule-cible">2–3 personnes · par semaine</div>
+            </div>
+          </div>
+          <p class="formule-slogan">« Mieux manger sans compliquer votre quotidien. »</p>
+          <div class="formule-stats">
+            <div class="stat"><span class="stat-val">35–50</span><span class="stat-label">repas possibles</span></div>
+            <div class="stat"><span class="stat-val">4–6h</span><span class="stat-label">économisées</span></div>
+          </div>
+          <div class="formule-prix-bloc">
+            <span class="prix-barre">50 000 FCFA</span>
+            <span class="prix-reel">22 500 <small>FCFA</small></span>
+          </div>
+          <a href="https://wa.me/22994293428?text=Bonjour%20Ahitch%C3%A9%20!%20Je%20souhaite%20commander%20la%20formule%20AHI%20%C3%89QUILIBR%C3%89%20(22%20500%20FCFA).%20Pouvez-vous%20me%20confirmer%20les%20d%C3%A9tails%20%3F" class="formule-btn formule-btn-featured" target="_blank" rel="noopener">
+            Commander — WhatsApp
+          </a>
+        </div>
+
+        <!-- CONFORT -->
+        <div class="formule-card formule-confort" data-reveal>
+          <div class="formule-header">
+            <span class="formule-emoji" aria-hidden="true">👑</span>
+            <div>
+              <div class="formule-name">AHI CONFORT</div>
+              <div class="formule-cible">Famille 4–6 · par semaine</div>
+            </div>
+          </div>
+          <p class="formule-slogan">« Votre cuisine organisée sans stress. »</p>
+          <div class="formule-stats">
+            <div class="stat"><span class="stat-val">60–90</span><span class="stat-label">repas possibles</span></div>
+            <div class="stat"><span class="stat-val">6–10h</span><span class="stat-label">économisées</span></div>
+          </div>
+          <div class="formule-prix-bloc">
+            <span class="prix-barre">110 000 FCFA</span>
+            <span class="prix-reel">50 300 <small>FCFA</small></span>
+          </div>
+          <a href="https://wa.me/22994293428?text=Bonjour%20Ahitch%C3%A9%20!%20Je%20souhaite%20commander%20la%20formule%20AHI%20CONFORT%20(50%20300%20FCFA).%20Pouvez-vous%20me%20confirmer%20les%20d%C3%A9tails%20%3F" class="formule-btn" target="_blank" rel="noopener">
+            Commander — WhatsApp
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Produits inclus -->
+      <div class="produits-inclus" data-reveal>
+        <p class="produits-label">Les 16 produits garantis dans chaque formule</p>
+        <div class="produits-tags">
+          <span>Riz local</span><span>Haricots</span><span>Coquillettes</span><span>Spaghetti</span>
+          <span>Couscous</span><span>Gari</span><span>Tapioca</span><span>Huile végétale</span>
+          <span>Tomates</span><span>Oignons</span><span>Sucre</span><span>Lait concentré</span>
+          <span>Œufs</span><span>Épices Ahitché</span><span>Assaisonnement</span><span>Huile de palme</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COMMENT ÇA MARCHE ========== -->
+  <section class="comment" id="comment">
+    <div class="container">
+      <div class="section-label">Simple &amp; rapide</div>
+      <h2 class="section-title">Commander en<br /><em>3 étapes</em></h2>
+
+      <div class="etapes-grid">
+        <div class="etape" data-reveal>
+          <div class="etape-num">01</div>
+          <div class="etape-icon" aria-hidden="true">📱</div>
+          <h3>Choisissez votre formule</h3>
+          <p>Essentiel, Équilibré ou Confort selon la taille de votre foyer. Cliquez sur "Commander" — WhatsApp s'ouvre automatiquement.</p>
+        </div>
+        <div class="etape-sep" aria-hidden="true">→</div>
+        <div class="etape" data-reveal>
+          <div class="etape-num">02</div>
+          <div class="etape-icon" aria-hidden="true">💳</div>
+          <h3>Payez en Mobile Money</h3>
+          <p>MTN MoMo ou Moov Money. Envoyez la capture d'écran à DJEGUI sur WhatsApp. Confirmation en moins de 30 minutes.</p>
+        </div>
+        <div class="etape-sep" aria-hidden="true">→</div>
+        <div class="etape" data-reveal>
+          <div class="etape-num">03</div>
+          <div class="etape-icon" aria-hidden="true">🛵</div>
+          <h3>Recevez à domicile</h3>
+          <p>Votre livreur vous appelle 30 minutes avant d'arriver. Livraison dans les 72h maximum. Zone Calavi Kpota &amp; environs.</p>
+        </div>
+      </div>
+
+      <div class="comment-cta" data-reveal>
+        <a href="https://wa.me/22994293428?text=Bonjour%20Ahitch%C3%A9%20!%20Je%20souhaite%20passer%20ma%20premi%C3%A8re%20commande." class="btn-primary" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.971 0C5.362 0 0 5.373 0 11.994c0 2.117.554 4.103 1.523 5.828L.057 23.882l6.218-1.632A11.946 11.946 0 0011.97 24c6.61 0 11.972-5.373 11.972-11.994C23.942 5.372 18.58 0 11.97 0zm.001 21.818a9.917 9.917 0 01-5.062-1.384l-.363-.216-3.761.987 1.004-3.665-.237-.376a9.918 9.918 0 01-1.523-5.295c0-5.475 4.453-9.934 9.942-9.934 5.488 0 9.941 4.46 9.941 9.934 0 5.476-4.453 9.935-9.941 9.935z" fill-rule="evenodd" clip-rule="evenodd"/></svg>
+          Passer ma première commande
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VARIABLES SEMAINE ========== -->
+  <section class="variables" id="variables">
+    <div class="container">
+      <div class="section-label">Cette semaine</div>
+      <h2 class="section-title">Ajoutez à votre<br /><em>formule</em></h2>
+      <p class="variables-sub">Chaque lundi, découvrez les produits frais et de saison disponibles cette semaine.</p>
+
+      <div class="variables-grid" id="variables-grid">
+        <!-- Injecté par script.js depuis variables.js -->
+        <div class="variables-loading" aria-live="polite">Chargement des produits…</div>
+      </div>
+
+      <div class="variables-cta" data-reveal>
+        <a href="#" class="btn-primary btn-variables" id="btn-variables">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.971 0C5.362 0 0 5.373 0 11.994c0 2.117.554 4.103 1.523 5.828L.057 23.882l6.218-1.632A11.946 11.946 0 0011.97 24c6.61 0 11.972-5.373 11.972-11.994C23.942 5.372 18.58 0 11.97 0zm.001 21.818a9.917 9.917 0 01-5.062-1.384l-.363-.216-3.761.987 1.004-3.665-.237-.376a9.918 9.918 0 01-1.523-5.295c0-5.475 4.453-9.934 9.942-9.934 5.488 0 9.941 4.46 9.941 9.934 0 5.476-4.453 9.935-9.941 9.935z" fill-rule="evenodd" clip-rule="evenodd"/></svg>
+          Ajouter à ma commande
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TÉMOIGNAGES ========== -->
+  <section class="temoignages" id="temoignages">
+    <div class="container">
+      <div class="section-label">Ils nous font confiance</div>
+      <h2 class="section-title">Ce que disent<br /><em>nos clients</em></h2>
+
+      <div class="temoignages-grid" id="temoignages-grid">
+        <!-- Placeholder avant vrais témoignages -->
+        <div class="temoignage-placeholder" data-reveal>
+          <div class="placeholder-icon" aria-hidden="true">🏠</div>
+          <p>Soyez parmi nos <strong>premiers clients fondateurs</strong> à Calavi Kpota.</p>
+          <p class="placeholder-sub">Commandez dès maintenant et bénéficiez du prix de lancement bloqué pendant 3 mois.</p>
+          <a href="https://wa.me/22994293428?text=Bonjour%20Ahitch%C3%A9%20!%20Je%20voudrais%20devenir%20client%20fondateur." class="btn-primary" target="_blank" rel="noopener">Devenir client fondateur</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GARANTIE ========== -->
+  <section class="garantie">
+    <div class="container">
+      <div class="garantie-inner" data-reveal>
+        <div class="garantie-icon" aria-hidden="true">🛡️</div>
+        <div class="garantie-text">
+          <h3>Garantie Ahitché</h3>
+          <p>Si votre formule est incomplète ou livrée avec plus de 24h de retard, le produit manquant ou un bon de compensation vous est offert à la prochaine livraison. <strong>Sans discussion.</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-mark">Ahi</span><span class="logo-accent">tché</span>
+          </div>
+          <p class="footer-tagline">Le marché, organisé pour vous.</p>
+          <a href="https://wa.me/22994293428" class="footer-wa" target="_blank" rel="noopener" aria-label="Contacter Ahitché sur WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.971 0C5.362 0 0 5.373 0 11.994c0 2.117.554 4.103 1.523 5.828L.057 23.882l6.218-1.632A11.946 11.946 0 0011.97 24c6.61 0 11.972-5.373 11.972-11.994C23.942 5.372 18.58 0 11.97 0zm.001 21.818a9.917 9.917 0 01-5.062-1.384l-.363-.216-3.761.987 1.004-3.665-.237-.376a9.918 9.918 0 01-1.523-5.295c0-5.475 4.453-9.934 9.942-9.934 5.488 0 9.941 4.46 9.941 9.934 0 5.476-4.453 9.935-9.941 9.935z" fill-rule="evenodd" clip-rule="evenodd"/></svg>
+            +229 94 29 34 28
+          </a>
+        </div>
+
+        <div class="footer-info">
+          <h4>Horaires</h4>
+          <p>Lundi – Samedi<br />9h00 – 18h00</p>
+        </div>
+
+        <div class="footer-info">
+          <h4>Zone de livraison</h4>
+          <p>Cotonou &amp; Abomey-Calavi<br />Calavi Kpota (zone prioritaire)</p>
+        </div>
+
+        <div class="footer-info">
+          <h4>Formules</h4>
+          <p>
+            <a href="#formules">AHI Essentiel</a><br />
+            <a href="#formules">AHI Équilibré</a><br />
+            <a href="#formules">AHI Confort</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="next-impact-mention">
+          Ce projet est développé avec le soutien financier du Programme de Formation Professionnelle et d'Entrepreneuriat des jeunes (FP2E), à travers le programme Next Impact mis en œuvre par l'Agence de Développement de Sèmè City, et financé par la Banque mondiale.
+        </p>
+        <p class="footer-copy">© 2026 Ahitché · Convention NEXT IMPACT N°171</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton WhatsApp flottant -->
+  <a href="https://wa.me/22994293428?text=Bonjour%20Ahitch%C3%A9%20!%20Je%20souhaite%20d%C3%A9couvrir%20vos%20formules." class="float-wa" target="_blank" rel="noopener" aria-label="Commander sur WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.971 0C5.362 0 0 5.373 0 11.994c0 2.117.554 4.103 1.523 5.828L.057 23.882l6.218-1.632A11.946 11.946 0 0011.97 24c6.61 0 11.972-5.373 11.972-11.994C23.942 5.372 18.58 0 11.97 0zm.001 21.818a9.917 9.917 0 01-5.062-1.384l-.363-.216-3.761.987 1.004-3.665-.237-.376a9.918 9.918 0 01-1.523-5.295c0-5.475 4.453-9.934 9.942-9.934 5.488 0 9.941 4.46 9.941 9.934 0 5.476-4.453 9.935-9.941 9.935z" fill-rule="evenodd" clip-rule="evenodd"/></svg>
+  </a>
+
+  <script src="variables.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
